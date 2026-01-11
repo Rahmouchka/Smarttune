@@ -1,0 +1,26 @@
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+*.local
+
+# Android
+*.iml
+.gradle/
+build/
+
+# Node / Angular
+node_modules/
+dist/
+
+# Logs
+*.log
+
+# Windows
+desktop.ini

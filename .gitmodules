@@ -1,0 +1,9 @@
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/Rahmouchka/SmarttuneFront
+[submodule "backend"]
+	path = backend
+	url = https://github.com/Rahmouchka/SmarttuneBackend
+[submodule "mobile"]
+	path = mobile
+	url = https://github.com/Rahmouchka/SmarttuneMobile
